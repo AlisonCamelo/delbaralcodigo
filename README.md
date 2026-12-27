@@ -3,7 +3,7 @@
 Programación y ciberseguridad explicadas en simple, en vídeos cortos verticales.
 Del bar a programar en 42 Madrid: Python y ciberseguridad sin humo.
 
-TikTok: [@delbaralcodigo](https://www.tiktok.com/@delbaralcodigo)
+TikTok: [@delbaralcodigo](https://www.tiktok.com/@delbaralcodigo) · Creado por [Alison Camelo](https://github.com/AlisonCamelo) · [LinkedIn](https://www.linkedin.com/in/alisoncamelo/)
 
 ## Secciones del canal
 
@@ -28,6 +28,7 @@ TikTok: [@delbaralcodigo](https://www.tiktok.com/@delbaralcodigo)
 - Ciberseguridad solo en defensa y conceptos. Nada que enseñe a atacar sistemas de terceros.
 - Sin soluciones de retos de wargames (OverTheWire, 42).
 - Noticias e industria: solo hechos verificados con fuente. Nada de rumores sobre personas.
-- Voz e imágenes generadas con IA: se etiquetan como contenido generado con IA en TikTok.
+- Imágenes dibujadas (mascota, escenas), nunca personas o escenas realistas generadas con IA. Si alguna vez se usan, llevan la etiqueta de IA de TikTok (obligatoria para contenido realista).
+- Voz: sintética genérica, nunca clonada de una persona real.
 - Música e imágenes: solo con licencia o libres de derechos.
 - Sin datos personales, contraseñas ni tokens en este repositorio.
